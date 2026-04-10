@@ -2,7 +2,12 @@
 name = "cuda-hierarchy"
 version = "0.1.0"
 edition = "2021"
-description = "Hierarchical control — tree-structured agent organizations with delegation, authority, escalation, and span-of-control limits"
+description = "Hierarchical organization and reporting structures"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Lucineer/cuda-hierarchy"
+readme = "README.md"
+keywords = ["ai", "fleet", "agent", "rust"]
+categories = ["science"]
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
