@@ -1,0 +1,8 @@
+[package]
+name = "cuda-hierarchy"
+version = "0.1.0"
+edition = "2021"
+description = "Hierarchical control — tree-structured agent organizations with delegation, authority, escalation, and span-of-control limits"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
